@@ -46,7 +46,7 @@ La manière dont une organisation est structurée influence profondément ses pr
 
 #### **A. Le Rôle du Product Operations (Product Ops)**
 
-### Le Product Ops est stratégique pour _**scaler**_ l'organisation. Son rôle est de libérer les PMs des tâches opérationnelles en créant l'infrastructure nécessaire, en standardisant les outils (_analytics_, _roadmapping_) et en établissant des standards de qualité et des _frameworks_ de décision communs.
+Le Product Ops est stratégique pour _**scaler**_ l'organisation. Son rôle est de libérer les PMs des tâches opérationnelles en créant l'infrastructure nécessaire, en standardisant les outils (_analytics_, _roadmapping_) et en établissant des standards de qualité et des _frameworks_ de décision communs.
 
 #### **B. La** _**Stack**_ **Technologique et les Bonnes Pratiques**
 
