@@ -1,6 +1,6 @@
 ### **1\. Types d'Organisations Produit**
 
-### La manière dont une organisation est structurée influence profondément ses pratiques et sa création de valeur.
+La manière dont une organisation est structurée influence profondément ses pratiques et sa création de valeur.
 
 #### **A. Feature factory vs. Outcome-driven**
 
@@ -35,37 +35,10 @@
 
 ### **3\. Modèles de Maturité Produit**
 
-### La maturité d'une organisation détermine ses pratiques. Le PM doit adapter son rôle en fonction du stade :
+ La maturité d'une organisation détermine ses pratiques. Le PM doit adapter son rôle en fonction du stade :
 
-### **Stade**
+<img width="655" height="593" alt="image" src="https://github.com/user-attachments/assets/991decb6-f587-49c1-a46b-6b4298ac1b5f" />
 
-### **Nom du Stade**
-
-### **Caractéristiques et Rôle du PM**
-
-### **1**
-
-### **Initial / Ad-hoc** (Project Driven)
-
-### Processus non formalisés, décisions opportunistes. Le PM fait beaucoup de _project management_ et doit éduquer l'organisation.
-
-### **2**
-
-### **En développement** (Solution Driven)
-
-### Début de structuration, reconnaissance du rôle de PM. Le PM se concentre sur l'établissement des processus de base et l'équilibrage stratégie/tactique.
-
-### **3**
-
-### **Défini / Géré** (Problem Driven)
-
-### Processus bien établis, culture _data-driven_. Le PM affine la stratégie, renforce l'excellence opérationnelle et le leadership d'influence.
-
-### **4**
-
-### **Optimisé / Leadership** (Mission Driven)
-
-### Organisation reconnue comme _driver_ de croissance, innovation continue. Le PM se concentre sur la vision long-terme, l'influence sur la stratégie corporate et le _mentoring_.
 
 ### **4\. Tooling & Gouvernance Produit**
 
